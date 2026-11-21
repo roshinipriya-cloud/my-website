@@ -1,0 +1,21 @@
+{
+  "name": "roshinipriya-portfolio",
+  "version": "1.0.0",
+  "description": "3D Developer Portfolio for Elecombadu Roshinipriya",
+  "type": "module",
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "dev": "node dev-runner.js",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "test": "node test-suite.js"
+  },
+  "keywords": [
+    "portfolio",
+    "threejs",
+    "react",
+    "mern",
+    "developer"
+  ]
+}
