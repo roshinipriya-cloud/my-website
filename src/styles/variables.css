@@ -1,0 +1,51 @@
+:root {
+  /* Core Palette: Deep Navy, Charcoal & Champagne Gold */
+  --bg-deep: #0A0F1E;
+  --bg-navy: #0E1528;
+  --bg-charcoal: #111827;
+  --bg-surface: rgba(17, 24, 39, 0.74);
+  --bg-surface-elevated: rgba(23, 32, 52, 0.84);
+  --bg-surface-solid: #141C2F;
+  --bg-glass-nav: rgba(12, 18, 34, 0.76);
+
+  /* Text Hierarchy (WCAG AA compliant) */
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+
+  /* Refined Champagne Gold Accent */
+  --accent: #D4AF37;
+  --accent-light: #E8CE7A;
+  --accent-dark: #9E7B1C;
+  --accent-soft: rgba(212, 175, 55, 0.14);
+  --accent-border: rgba(212, 175, 55, 0.34);
+  --accent-glow: rgba(212, 175, 55, 0.18);
+
+  /* Glass & Bevel Edges */
+  --edge-highlight: rgba(255, 255, 255, 0.11);
+  --edge-subtle: rgba(148, 163, 184, 0.16);
+  --edge-inner: rgba(255, 255, 255, 0.05);
+
+  /* 3D Depth Shadows */
+  --shadow-ambient: 0 24px 60px -18px rgba(3, 6, 15, 0.85), 0 8px 24px -10px rgba(3, 6, 15, 0.65);
+  --shadow-card: 0 20px 45px -15px rgba(2, 5, 14, 0.8), 0 4px 14px -4px rgba(2, 5, 14, 0.55);
+  --shadow-card-hover: 0 30px 60px -15px rgba(2, 5, 14, 0.92), 0 10px 26px -6px rgba(212, 175, 55, 0.14);
+  --shadow-button: 0 6px 0 #7C5E12, 0 12px 22px -6px rgba(2, 5, 14, 0.75);
+  --shadow-button-secondary: 0 5px 0 #0B1120, 0 12px 22px -6px rgba(2, 5, 14, 0.7);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout & Spacing */
+  --container-max: 1160px;
+  --nav-height: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+
+  /* Motion */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 380ms var(--ease-smooth);
+}

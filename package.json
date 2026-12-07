@@ -1,21 +1,25 @@
 {
-  "name": "roshinipriya-portfolio",
+  "name": "roshinipriya-3d-portfolio",
+  "private": true,
   "version": "1.0.0",
-  "description": "3D Developer Portfolio for Elecombadu Roshinipriya",
+  "description": "Classic, elegant 3D developer portfolio for Elecombadu Roshinipriya built with React, Vite, React Three Fiber, Drei, and Framer Motion",
   "type": "module",
   "scripts": {
-    "dev:server": "cd server && npm run dev",
-    "dev:client": "cd client && npm run dev",
-    "dev": "node dev-runner.js",
-    "build": "cd client && npm run build",
-    "start": "cd server && npm start",
-    "test": "node test-suite.js"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   },
-  "keywords": [
-    "portfolio",
-    "threejs",
-    "react",
-    "mern",
-    "developer"
-  ]
+  "dependencies": {
+    "@react-three/drei": "^9.114.3",
+    "@react-three/fiber": "^8.17.10",
+    "framer-motion": "^11.11.17",
+    "lucide-react": "^0.453.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  }
 }
